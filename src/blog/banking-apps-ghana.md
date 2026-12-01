@@ -81,7 +81,7 @@ title: "Mobile Banking Apps in Ghana: StanChart, GCB, UMB, Ecobank, NIB ..."
        <ul>
         <li><a href="https://play.google.com/store/apps/details?id=com.absa.gh.mobile.android.ui">Barclays Ghana App </a>(Android)</li>
         <li><a href="https://apps.apple.com/us/app/absa-ghana/id1494875850?ls=1">Barclays Ghana App </a>(iOS)</li>
-        <li>Mobile banking code for Barclays Ghana *895#</li>
+        <li>Mobile banking USSD code for Barclays Ghana *895#</li>
       </ul>
 
 <h2>UBA Mobile Banking App</h2>

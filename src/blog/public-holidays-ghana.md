@@ -1,15 +1,20 @@
 ---
 layout: "layouts/blog-base.html"
 title: "Holidays in Ghana 2027"
-description: "Ghana's 2027 public holidays, projected Eid dates, and possible substitute observances."
+description: "Public Holidays in Ghana 2027"
 ---
 
-<p>Ghana has 14 statutory public holidays in 2027. The dates below are the dates set by law; any substitute observances must be officially declared.</p>
+<p>Ghana has 14 statutory public holidays in 2027.</p>
 
-<p>As of 24 December 2026, the official 2027 holiday calendar has not been published. The Office of the Head of the Civil Service says the dates for Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha are awaiting official announcement. Dates marked with an asterisk are projections and may change. <a href="https://ohcs.gov.gh/?full=1&amp;mo=9&amp;yr=2026" target="_blank" rel="noopener">Check the OHCS calendar</a> and <a href="https://www.timeanddate.com/holidays/ghana/2027" target="_blank" rel="noopener">current date projections</a>.</p>
-
-<p>The statutory list and rules for substitute holidays are set out in the <a href="https://repository.parliament.gh/server/api/core/bitstreams/80ba622d-5b8f-4982-af82-626defd65022/content" target="_blank" rel="noopener">Public Holidays and Commemorative Days (Amendment) Act, 2025</a>. The President may declare substitute observance dates by Executive Instrument. No substitute dates for 2027 have been officially confirmed.</p>
-
+<p>1st July - Republic Day is now back as an official public holiday in Ghana and will be observed as such.</p>
+<p>Looking for all the official public holidays in Ghana 2027 at one place? Find them here.</p>
+<p>In 2027, Ghana will have 14 public holidays.</p> 
+        <p>The <a href="https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Public-Holidays-Bill-passed-Minority-walks-out-again-728171" target="_blank" rel="noopener"> 25th May AU Day and 4th August Founders' Day </a> are no public longer holidays in Ghana.</p>
+<p><em>Note:</em> When a public holiday falls on a Saturday or Sunday in Ghana, 
+       the following Monday is usually declared a holiday and observed.</p>
+<p>When a holiday falls on Tuesday, Wednesday and Thursday, it will be moved to either Monday or Friday.</p>
+<h2>What is Shaqq Day?</h2>
+<p>Shaqq Day is a official public holiday in Ghana observed on the day right after Eid-ul-Fitr.</p>
 <h2>Ghana public holidays in 2027</h2>
 <ol>
   <li>New Year's Day - <span style="color:#ff4200">Friday, 1 January</span></li>
@@ -33,7 +38,7 @@ description: "Ghana's 2027 public holidays, projected Eid dates, and possible su
 <blockquote>Popular post: <a href="https://goldchestgh.com/blog/shortcodes-for-mobile-networks"><em>Short Codes for All Mobile Networks in Ghana</em></a></blockquote>
 
 <h2>Other notable days in Ghana in 2027</h2>
-<p>These dates are not statutory public holidays.</p>
+<p>These dates are not official public holidays.</p>
 <ul>
   <li>Valentine's Day / National Chocolate Day - <span style="color:#ff4200">Sunday, 14 February</span></li>
   <li>7 March - <span style="color:#ff4200">Sunday</span> (school breaks may vary)</li>
@@ -53,7 +58,7 @@ description: "Ghana's 2027 public holidays, projected Eid dates, and possible su
 <p>There are 14 statutory public holidays. An official substitute observance date may also be declared for some holidays.</p>
 
 <h3>Are the 2027 Eid dates confirmed?</h3>
-<p>No. Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha depend on lunar observation and await official announcement. The dates in this list are projections.</p>
+<p>No. Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha depend on lunar observation and await official announcement.</p>
 
 <h3>When is Easter in Ghana in 2027?</h3>
 <p>Good Friday is 26 March and Easter Monday is 29 March.</p>

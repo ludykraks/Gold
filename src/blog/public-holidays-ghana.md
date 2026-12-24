@@ -1,69 +1,74 @@
 ---
 layout: "layouts/blog-base.html"
-title: "Holidays in Ghana 2026"
-
+title: "Holidays in Ghana 2027"
+description: "Ghana's 2027 public holidays, projected Eid dates, and possible substitute observances."
 ---
- <p>1st July - Republic Day is now back as an official public holiday in Ghana and will be observed as such.</p>
-  <p>Looking for all the official public holidays in Ghana (2025 and 2026) at one place? Find them here.</p>
-      <p>In 2026, Ghana will have 13 public holidays.</p> 
-        <p>The <a href="https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Public-Holidays-Bill-passed-Minority-walks-out-again-728171" target="_blank" rel="noopener"> 25th May AU Day and 4th August Founders' Day </a> are no public longer holidays in Ghana.</p>
-      <p><em>Note:</em> When a public holiday falls on a Saturday or Sunday in Ghana, 
-       the following Monday is usually declared a holiday and observed.</p>
-       <p>When a holiday falls on Tuesday, Wednesday and Thursday, it will be moved to either Monday or Friday.</p>
-      <p>The following are the official public holidays in Ghana <strong>2025</strong>.</p>
 
+<p>Ghana has 14 statutory public holidays in 2027. The dates below are the dates set by law; any substitute observances must be officially declared.</p>
 
-       <p>The following are the official public holidays in Ghana <strong>2026</strong>.</p>
+<p>As of 24 December 2026, the official 2027 holiday calendar has not been published. The Office of the Head of the Civil Service says the dates for Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha are awaiting official announcement. Dates marked with an asterisk are projections and may change. <a href="https://ohcs.gov.gh/?full=1&amp;mo=9&amp;yr=2026" target="_blank" rel="noopener">Check the OHCS calendar</a> and <a href="https://www.timeanddate.com/holidays/ghana/2027" target="_blank" rel="noopener">current date projections</a>.</p>
 
-  <ol>
-       <li>New Year's Day - <span style="color:#ff4200">Thursday, 1st January</span></li>
-       <li>Constitution Day - <span style="color:#ff4200">Wednesday, 7th January.</span> To be observed on Friday 9th January </li>
-       <li>Independence Day - <span style="color:#ff4200">Friday, 6th March</span></li>
-       <li>Eid al-Fitr - <span style="color:#ff4200">Monday, 20th March</span>*</li>
-       <li>Good Friday - <span style="color:#ff4200">Friday, 3rd April</span></li>
-       <li>Easter Monday - <span style="color:#ff4200">Monday, 6th April</span></li>
-       <li>May Day/Workers' Day - <span style="color:#ff4200">Friday, 1st May</span></li>
-       <li>Eid al-Adha - <span style="color:#ff4200">Wed, 27th June</span>*</li>
-       <li>Republic Day - <span style="color:#ff4200">Wednesday, 1st July</span></li>
-       <li>Founder's Day - <span style="color:#ff4200">Monday, 21st September</span></li>
-       <li>Farmers' Day - <span style="color:#ff4200">Friday, 4th December</span></li>
-       <li>Christmas Day - <span style="color:#ff4200">Friday, 25th December</span></li>
-       <li>Boxing Day - <span style="color:#ff4200">Saturday, 26th December</span></li>
-     </ol>    
-     
-  <p> * Subject to visibility of the moon.</p>
+<p>The statutory list and rules for substitute holidays are set out in the <a href="https://repository.parliament.gh/server/api/core/bitstreams/80ba622d-5b8f-4982-af82-626defd65022/content" target="_blank" rel="noopener">Public Holidays and Commemorative Days (Amendment) Act, 2025</a>. The President may declare substitute observance dates by Executive Instrument. No substitute dates for 2027 have been officially confirmed.</p>
 
+<h2>Ghana public holidays in 2027</h2>
+<ol>
+  <li>New Year's Day - <span style="color:#ff4200">Friday, 1 January</span></li>
+  <li>Constitution Day - <span style="color:#ff4200">Thursday, 7 January</span></li>
+  <li>Independence Day - <span style="color:#ff4200">Saturday, 6 March</span></li>
+  <li>Eid-ul-Fitr - <span style="color:#ff4200">Wednesday, 10 March*</span></li>
+  <li>Shaqq Day - <span style="color:#ff4200">Thursday, 11 March*</span></li>
+  <li>Good Friday - <span style="color:#ff4200">Friday, 26 March</span></li>
+  <li>Easter Monday - <span style="color:#ff4200">Monday, 29 March</span></li>
+  <li>Labour Day - <span style="color:#ff4200">Saturday, 1 May</span></li>
+  <li>Eid-ul-Adha - <span style="color:#ff4200">Monday, 17 May*</span></li>
+  <li>Republic Day - <span style="color:#ff4200">Thursday, 1 July</span></li>
+  <li>Founders' Day - <span style="color:#ff4200">Tuesday, 21 September</span></li>
+  <li>Farmers' Day - <span style="color:#ff4200">Friday, 3 December</span></li>
+  <li>Christmas Day - <span style="color:#ff4200">Saturday, 25 December</span></li>
+  <li>Boxing Day - <span style="color:#ff4200">Sunday, 26 December</span></li>
+</ol>
 
-  <blockquote>Popular Post: <a href= "https://goldchestgh.com/blog/shortcodes-for-mobile-networks"><em>Short Codes for All Mobile Networks in Ghana</em></a>
-     </blockquote>
+<p><em>* Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha dates are tentative projections. Their observed dates are announced by the Office of the Chief Imam. Substitute observance dates for holidays that fall on weekends or midweek are also subject to an official declaration.</em></p>
 
-<h2>Other notable days in Ghana 2026</h2>
-     <p>The holidays below are not official public holidays in Ghana.</p>
-     <ul>
-      <li>Valentine's/Chocolate Day - <span style="color:#ff4200">Sunday, 14th February</span></li>
-      <li>7th March (Rest Holiday for only Primary and High School Students in Ghana)</li>
-      <li>April Fool's Day - <span style="color:#ff4200">Wednesday, 1st April</span></li>
-      <li>Mother's Day in Ghana- <span style="color:#ff4200">Sunday, 10th May</span></li> 
-      <li>African Union Day - <span style="color:#ff4200">Monday, 25th May</span></li>
-      <li>Father's Day in Ghana - <span style="color:#ff4200">Sunday, 21st June</span></li>
-     </ul>
-     <p>Click on the image below to save it</p>
-     <p><a href="/images/blogpics/holidays-2026.jpg" download= "Ghana Holidays 2026" rel= "noopener"> <img src= "/images/blogpics/holidays-ghana-2026.jpg" alt= "Holidays in Ghana 2026" class= "img-responsive center-block" title="Click to save holidays" loading="lazy"></a></p>
-   
-     <hr>
+<blockquote>Popular post: <a href="https://goldchestgh.com/blog/shortcodes-for-mobile-networks"><em>Short Codes for All Mobile Networks in Ghana</em></a></blockquote>
+
+<h2>Other notable days in Ghana in 2027</h2>
+<p>These dates are not statutory public holidays.</p>
+<ul>
+  <li>Valentine's Day / National Chocolate Day - <span style="color:#ff4200">Sunday, 14 February</span></li>
+  <li>7 March - <span style="color:#ff4200">Sunday</span> (school breaks may vary)</li>
+  <li>April Fool's Day - <span style="color:#ff4200">Thursday, 1 April</span></li>
+  <li>Mother's Day - <span style="color:#ff4200">Sunday, 9 May</span></li>
+  <li>African Union Day - <span style="color:#ff4200">Tuesday, 25 May</span> (a commemorative day, not a public holiday)</li>
+  <li>Father's Day - <span style="color:#ff4200">Sunday, 20 June</span></li>
+</ul>
+
+<p>Click the image to save the 2027 holiday calendar.</p>
+<p><a href="/images/blogpics/holidays-ghana-2027.jpg" download="Ghana Holidays 2027.jpg" rel="noopener"><img src="/images/blogpics/holidays-ghana-2027.jpg" alt="2027 public holidays in Ghana" class="img-responsive center-block" title="Click to save holidays" loading="lazy"></a></p>
+
+<hr>
 
 <h2>FAQs</h2>
-      <h3>Is 1st July a holiday in Ghana?</h3>
-      <p>Yes, it is back as an official holiday, it will be observed on Wednesday, July 1, 2026</p>
-      <h3>When are the Easter Holidays in Ghana?</h3>
-      <p>The Easter holidays in Ghana start on Good Friday, 3rd April and ends on Easter Monday, 6th April, 2026</p>  
-      <h3>Is 7th January a holiday in Ghana?</h3>
-      <p>Yes, 7th January is a holiday in Ghana - Constitution Day.</p>
-      <h3>Is 4th August a holiday in Ghana?</h3>
-      <p>It is no longer a holiday in Ghana</p>
-      <h3>Is 25th May still a holiday in Ghana?</h3>
-      <p>No, it's no longer an official public holiday. Therefore it will not be observed.</p>
-      <h3>Do Banks in Ghana work on holidays?</h3>
-      <p>No, banks in Ghana don't work on holidays.</p>
-      <h3>When is Farmers Day 2026?</h3>
-      <p>This year's Farmers' Day statutory public holiday is on Friday 4th December, 2025.</p>
+<h3>How many public holidays are there in Ghana in 2027?</h3>
+<p>There are 14 statutory public holidays. An official substitute observance date may also be declared for some holidays.</p>
+
+<h3>Are the 2027 Eid dates confirmed?</h3>
+<p>No. Eid-ul-Fitr, Shaqq Day and Eid-ul-Adha depend on lunar observation and await official announcement. The dates in this list are projections.</p>
+
+<h3>When is Easter in Ghana in 2027?</h3>
+<p>Good Friday is 26 March and Easter Monday is 29 March.</p>
+
+<h3>Is 1 July a public holiday in Ghana?</h3>
+<p>Yes. Republic Day is a statutory public holiday on 1 July.</p>
+
+<h3>Is 4 August a public holiday in Ghana?</h3>
+<p>No. Founders' Day is observed on 21 September.</p>
+
+<h3>Is 25 May a public holiday in Ghana?</h3>
+<p>No. African Union Day is a commemorative day, not a statutory public holiday.</p>
+
+<h3>When is Farmers' Day in 2027?</h3>
+<p>Farmers' Day falls on Friday, 3 December 2027, the first Friday in December.</p>
+
+<h3>Do banks in Ghana open on public holidays?</h3>
+<p>Most bank branches close on public holidays. Check with your bank for its branch hours and service notices.</p>
